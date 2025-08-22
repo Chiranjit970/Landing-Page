@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- House outline -->
+  <path d="M400 100L150 300V500H650V300L400 100Z" fill="#f5f5f5" stroke="#333" stroke-width="5"/>
+  
+  <!-- Roof -->
+  <path d="M400 100L150 300H650L400 100Z" fill="#4CAF50" stroke="#388E3C" stroke-width="5"/>
+  
+  <!-- Door -->
+  <rect x="350" y="400" width="100" height="100" fill="#795548" stroke="#5D4037" stroke-width="3"/>
+  <circle cx="430" cy="450" r="7" fill="#FFC107"/>
+  
+  <!-- Windows -->
+  <rect x="200" y="350" width="80" height="80" fill="#2196F3" stroke="#1976D2" stroke-width="3" opacity="0.8"/>
+  <rect x="520" y="350" width="80" height="80" fill="#2196F3" stroke="#1976D2" stroke-width="3" opacity="0.8"/>
+  
+  <!-- Window frames -->
+  <line x1="240" y1="350" x2="240" y2="430" stroke="#fff" stroke-width="3"/>
+  <line x1="200" y1="390" x2="280" y2="390" stroke="#fff" stroke-width="3"/>
+  <line x1="560" y1="350" x2="560" y2="430" stroke="#fff" stroke-width="3"/>
+  <line x1="520" y1="390" x2="600" y2="390" stroke="#fff" stroke-width="3"/>
+  
+  <!-- Smart home elements -->
+  <!-- Central hub -->
+  <circle cx="400" cy="300" r="40" fill="#E0E0E0" stroke="#9E9E9E" stroke-width="3"/>
+  <circle cx="400" cy="300" r="30" fill="#4CAF50" stroke="#388E3C" stroke-width="2"/>
+  <circle cx="400" cy="300" r="20" fill="#81C784"/>
+  <circle cx="400" cy="300" r="10" fill="#fff"/>
+  
+  <!-- Connection lines -->
+  <line x1="400" y1="300" x2="240" y2="390" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="400" y1="300" x2="560" y2="390" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  <line x1="400" y1="300" x2="400" y2="450" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Thermostat -->
+  <circle cx="300" cy="250" r="20" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="2"/>
+  <circle cx="300" cy="250" r="15" fill="#E0E0E0"/>
+  <text x="300" y="255" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">72°</text>
+  <line x1="400" y1="300" x2="300" y2="250" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Security camera -->
+  <rect x="500" y="250" width="30" height="20" rx="5" fill="#616161" stroke="#424242" stroke-width="2"/>
+  <circle cx="515" cy="260" r="5" fill="#2196F3"/>
+  <line x1="400" y1="300" x2="515" y2="260" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Wireless signals -->
+  <path d="M400 260 Q420 240 440 260" fill="none" stroke="#4CAF50" stroke-width="2"/>
+  <path d="M400 250 Q430 220 460 250" fill="none" stroke="#4CAF50" stroke-width="2"/>
+  <path d="M400 240 Q440 200 480 240" fill="none" stroke="#4CAF50" stroke-width="2"/>
+  
+  <!-- Mobile device -->
+  <rect x="650" y="400" width="40" height="70" rx="5" fill="#424242" stroke="#212121" stroke-width="2"/>
+  <rect x="655" y="410" width="30" height="50" fill="#2196F3" stroke="#1976D2" stroke-width="1"/>
+  <circle cx="670" cy="470" r="5" fill="#E0E0E0"/>
+  <line x1="400" y1="300" x2="650" y2="435" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Smart light bulb -->
+  <path d="M400 180 L390 200 L410 200 Z" fill="#FFC107" stroke="#FFA000" stroke-width="2"/>
+  <circle cx="400" cy="170" r="15" fill="#FFEB3B" stroke="#FFC107" stroke-width="2"/>
+  <path d="M395 155 L405 155 L405 165 L395 165 Z" fill="#FFA000"/>
+  <line x1="400" y1="300" x2="400" y2="180" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+  
+  <!-- Energy efficiency indicator -->
+  <path d="M150 350 L130 350 L130 450 L150 450 Z" fill="#E0E0E0" stroke="#9E9E9E" stroke-width="2"/>
+  <rect x="132" y="370" width="16" height="60" fill="#4CAF50"/>
+  <line x1="130" y1="370" x2="150" y2="370" stroke="#9E9E9E" stroke-width="1"/>
+  <line x1="130" y1="400" x2="150" y2="400" stroke="#9E9E9E" stroke-width="1"/>
+  <line x1="130" y1="430" x2="150" y2="430" stroke="#9E9E9E" stroke-width="1"/>
+  <line x1="400" y1="300" x2="150" y2="400" stroke="#4CAF50" stroke-width="2" stroke-dasharray="5,5"/>
+</svg>

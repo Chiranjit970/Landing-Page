@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="100" fill="#f5f5f5"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="85" r="40" fill="#F5CFA5"/>
+  
+  <!-- Hair -->
+  <path d="M60 70 Q60 40 100 40 Q140 40 140 70 L140 90 Q140 95 135 95 L65 95 Q60 95 60 90 Z" fill="#212121"/>
+  <path d="M60 70 L60 90 Q60 95 65 95 L75 95 L75 75 Q75 70 80 70 L120 70 Q125 70 125 75 L125 95 L135 95 Q140 95 140 90 L140 70 Z" fill="#212121"/>
+  
+  <!-- Glasses -->
+  <rect x="75" y="75" width="20" height="15" rx="5" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+  <rect x="105" y="75" width="20" height="15" rx="5" fill="none" stroke="#9E9E9E" stroke-width="2"/>
+  <line x1="95" y1="82" x2="105" y2="82" stroke="#9E9E9E" stroke-width="2"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="85" cy="82" rx="3" ry="4" fill="#3E2723"/>
+  <ellipse cx="115" cy="82" rx="3" ry="4" fill="#3E2723"/>
+  
+  <!-- Nose -->
+  <path d="M100 85 L103 95 L100 95" fill="none" stroke="#E0A87E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Mouth -->
+  <path d="M90 105 L110 105" fill="none" stroke="#E0A87E" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Beard -->
+  <path d="M85 105 Q100 125 115 105 L115 115 Q100 130 85 115 Z" fill="#5D4037" opacity="0.7"/>
+  
+  <!-- Neck -->
+  <path d="M90 125 L90 140 L110 140 L110 125" fill="#F5CFA5"/>
+  
+  <!-- Clothes -->
+  <path d="M60 200 L60 150 L85 140 L115 140 L140 150 L140 200 Z" fill="#1976D2"/>
+  
+  <!-- Shirt collar -->
+  <path d="M85 140 L95 150 L100 140 L105 150 L115 140" fill="white" stroke="white" stroke-width="2"/>
+  
+  <!-- Tie -->
+  <path d="M100 140 L95 155 L100 170 L105 155 Z" fill="#F44336"/>
+</svg>
